@@ -8,6 +8,7 @@
   <title>Briefly — L’essentiel de vos actualités</title>
   <link rel="icon" type="image/png" href="assets/briefly.png">
   <link rel="stylesheet" href="styles.css">
+  <style>.play-button:disabled{max-width:100%;gap:10px;border:0;background:#e8e4f6;color:#51486c;font:inherit;font-weight:700;text-align:left;cursor:default}</style>
 </head>
 <body>
   <header class="top wrap">
@@ -20,7 +21,10 @@
         <p class="eyebrow"><span aria-hidden="true"></span> Lecteur d’actualités</p>
         <h1 id="titre">Vos sources.<br><em>L’essentiel.</em></h1>
         <p class="intro">Retrouvez Google News, Feedly, Inoreader et YouTube au même endroit. Lisez à votre rythme et résumez les articles qui vous intéressent avec Gemini.</p>
-        <a class="button" href="#fonctionnalites">Découvrir Briefly <span aria-hidden="true">↓</span></a>
+        <button class="button play-button" type="button" disabled aria-describedby="play-status">
+          <span aria-hidden="true">▶</span> Découvrir sur Google Play
+        </button>
+        <p class="note" id="play-status">Briefly n’est pas encore disponible sur Google Play.</p>
         <p class="note">Pas de compte Briefly à créer.</p>
       </div>
       <figure class="visual">
