@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Briefly brings Google News, Feedly, Inoreader, and YouTube together. Browse your sources, summarize articles with Gemini, and save your favorites.">
+  <meta name="theme-color" content="#f7f6fc">
+  <title>Briefly — The news that matters</title>
+  <link rel="icon" type="image/png" href="../assets/briefly.png">
+  <link rel="stylesheet" href="../styles.css">
+  <style>.play-button:disabled{max-width:100%;gap:10px;border:0;background:#e8e4f6;color:#51486c;font:inherit;font-weight:700;text-align:left;cursor:default}</style>
+  <link rel="alternate" hreflang="fr" href="../">
+</head>
+<body>
+  <header class="top wrap">
+    <a class="brand" href="./"><img src="../assets/briefly.png" alt="" width="40" height="40">Briefly</a>
+    <a class="nav" href="#fonctionnalites">Features <span aria-hidden="true">↘</span></a>
+    <nav class="language-switch" aria-label="Language"><a href="../" hreflang="fr" lang="fr" aria-label="Français">FR</a><span aria-current="true">EN</span></nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="titre">
+      <div>
+        <p class="eyebrow"><span aria-hidden="true"></span> News reader</p>
+        <h1 id="titre">Your sources.<br><em>The essentials.</em></h1>
+        <p class="intro">Find Google News, Feedly, Inoreader, and YouTube in one place. Read at your own pace and use Gemini to summarize the articles you care about.</p>
+        <button class="button play-button" type="button" disabled aria-describedby="play-status">
+          <span aria-hidden="true">▶</span> Discover on Google Play
+        </button>
+        <p class="note" id="play-status">Briefly is not yet available on Google Play.</p>
+      </div>
+      <figure class="visual">
+        <div class="mock">
+          <div class="mock-head"><img src="../assets/briefly.png" alt="" width="33" height="33">Briefly</div>
+          <div class="mock-body">
+            <div class="mock-label">Your sources</div>
+            <ul class="sources">
+              <li><span class="dot blue" aria-hidden="true"></span>Google News</li>
+              <li><span class="dot green" aria-hidden="true"></span>Feedly</li>
+              <li><span class="dot violet" aria-hidden="true"></span>Inoreader</li>
+              <li><span class="dot red" aria-hidden="true"></span>YouTube</li>
+            </ul>
+            <div class="summary"><span class="spark" aria-hidden="true">✦</span><div><strong>Article summary</strong><p>Key points on demand.</p></div></div>
+          </div>
+        </div>
+      </figure>
+    </section>
+    <section id="fonctionnalites" class="features wrap" aria-labelledby="titre-fonctions">
+      <p class="eyebrow"><span aria-hidden="true"></span> Features</p>
+      <h2 id="titre-fonctions">From discovery to reading</h2>
+      <div class="grid">
+        <article><span class="index" aria-hidden="true">01</span><h3>All your sources in one place</h3><p>Switch between Google News, your RSS feeds in Feedly or Inoreader, and YouTube without leaving the app.</p></article>
+        <article><span class="index" aria-hidden="true">02</span><h3>Summaries on demand</h3><p>Use your Gemini key to summarize accessible article content. You can also use Briefly without enabling summaries.</p></article>
+        <article><span class="index" aria-hidden="true">03</span><h3>Save it for later</h3><p>Save favorites and summaries on your device, then share them whenever you like.</p></article>
+        <article style="grid-column:1 / -1"><span class="index" aria-hidden="true">04</span><h3>YouTube: watch or summarize</h3><p>Open a video in Briefly or share its link from YouTube. Use your Gemini key to request a summary when a transcript is available. On Android, the built-in ad blocker filters advertising requests. The optional SponsorBlock integration skips community-reported sponsored segments within videos.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap" style="flex-wrap:wrap">
+    <span>Briefly</span>
+    <a href="terms.html">Terms of use</a>
+    <a href="privacy-policy.html">Privacy</a>
+    <a href="#titre">Back to top ↑</a>
+  </footer>
+</body>
+</html>
